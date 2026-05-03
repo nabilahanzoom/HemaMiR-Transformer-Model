@@ -1,0 +1,48 @@
+==== MODEL EVALUATION STARTED ====
+Test samples: 222
+Disease classes: 15
+Context classes: 2
+Tokenizer loaded.
+Model loaded on device: cpu
+
+==============================
+DISEASE RESULTS
+==============================
+Amyotrophic Lateral Sclerosis - Precision: 1.0000, Recall: 0.7500, F1-score: 0.8571
+Brain Neoplasms      - Precision: 0.6667, Recall: 1.0000, F1-score: 0.8000
+Cholangiocarcinoma   - Precision: 0.6667, Recall: 0.5714, F1-score: 0.6154
+Esophageal Neoplasms - Precision: 0.6471, Recall: 0.6875, F1-score: 0.6667
+Glioblastoma         - Precision: 0.8000, Recall: 0.5000, F1-score: 0.6154
+Glioma               - Precision: 0.7273, Recall: 1.0000, F1-score: 0.8421
+Hematologic Neoplasms - Precision: 0.3333, Recall: 0.3333, F1-score: 0.3333
+Leukemia             - Precision: 0.7561, Recall: 0.8857, F1-score: 0.8158
+Lung Neoplasms       - Precision: 0.7609, Recall: 0.7955, F1-score: 0.7778
+Lymphoma             - Precision: 0.8077, Recall: 0.6000, F1-score: 0.6885
+Medulloblastoma      - Precision: 1.0000, Recall: 0.3636, F1-score: 0.5333
+Multiple Myeloma     - Precision: 0.6667, Recall: 0.8000, F1-score: 0.7273
+Neuroblastoma        - Precision: 0.2308, Recall: 0.5000, F1-score: 0.3158
+Osteosarcoma         - Precision: 0.7143, Recall: 0.7143, F1-score: 0.7143
+Rectal Neoplasms     - Precision: 0.6000, Recall: 0.4286, F1-score: 0.5000
+
+------ Overall Disease Metrics ------
+Accuracy : 0.7072
+Precision : 0.7359
+Recall : 0.7072
+F1-score : 0.7059
+ROC-AUC : 0.9625
+
+==============================
+CONTEXT RESULTS
+==============================
+blood_cancer         - Precision: 0.7386, Recall: 0.7386, F1-score: 0.7386
+non_blood_cancer     - Precision: 0.8284, Recall: 0.8284, F1-score: 0.8284
+
+------ Overall Context Metrics ------
+Accuracy : 0.7928
+Precision : 0.7928
+Recall : 0.7928
+F1-score : 0.7928
+ROC-AUC : 0.8361
+Figures saved in Evaluation_figures folder
+
+==== EVALUATION COMPLETED SUCCESSFULLY ====
